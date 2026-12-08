@@ -80,6 +80,7 @@ href="https://athena-designs.com/" target="_blank">WANT TO KNOW MORE?</a>
 
 <!--  Connect me on <a href="https://www.linkedin.com/in/hidaytrahman/">![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)</a> -->
  
-
-- Also available on [X]([https://x.com/athena-designs](https://x.com/designs_athena)) 
+-  Available on [![X](https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white)](https://x.com/athena-designs) and 
+[![Bluesky](https://img.shields.io/badge/-Bluesky-05122A?style=flat&logo=bluesky)](https://bsky.app/profile/athena-designs.bsky.social)
+  
 

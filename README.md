@@ -21,11 +21,10 @@ Here are some ideas to get you started:
 
 <h3>In ♥️ with 👩🏽‍💻 Coding, and Photgraphy📷 and Cycling<h3>
 <p>I am a problem solver. I thrive on utilizing my peers’ and my combined experience to produce creative, elegant solutions to difficult problems.</p>
-<a 
-style="background: #24292e; padding: 5px 15px; color: #fff; border-radius: 5px;margin: 10px 0; display: inline-block"
-href="https://athena-designs.com/">WANT TO KNOW MORE?</a>
+<a style="background: #24292e; padding: 5px 15px; color: #fff; border-radius: 5px;margin: 10px 0; display: inline-block"
+href="https://athena-designs.com/" target="_blank">WANT TO KNOW MORE?</a>
 
-/
+
 <br />
 <br />          
 

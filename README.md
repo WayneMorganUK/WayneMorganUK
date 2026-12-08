@@ -72,11 +72,6 @@ href="https://athena-designs.com/" target="_blank">WANT TO KNOW MORE?</a>
 ![WordPress](https://img.shields.io/badge/-WordPress-05122A?style=flat&logo=wordpress)&nbsp;
 ![jQuery](https://img.shields.io/badge/-jQuery-05122A?style=flat&logo=jquery)&nbsp;
 
-</div>
-
-<br />
-<br />
-<br />
 <br />
 
 <h2>📫 How to reach me:</h2>

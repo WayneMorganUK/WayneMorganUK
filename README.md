@@ -19,17 +19,15 @@ Here are some ideas to get you started:
 
 [![Visitor](https://visitor-badge.laobi.icu/badge?page_id=waynemorganuk/waynemorganuk)](https://github.com/waynemorganuk) [![GitHub followers](https://img.shields.io/github/followers/waynemorganuk.svg?style=social&label=Follow)](https://github.com/waynemorganuk?tab=followers)
 
-<h3>In ♥️ with 👩🏽‍💻 Coding, and Photgraphy📷 and Cycling
-  <br />
-Specially ! Sveltekit</h3>
+<h3>In ♥️ with 👩🏽‍💻 Coding, and Photgraphy📷 and Cycling<h3>
 <p>I am a problem solver. I thrive on utilizing my peers’ and my combined experience to produce creative, elegant solutions to difficult problems.</p>
 <a 
 style="background: #24292e; padding: 5px 15px; color: #fff; border-radius: 5px;margin: 10px 0; display: inline-block"
 href="https://athena-designs.com/">WANT TO KNOW MORE?</a>
 
-
+/
 <br />
-<br />
+<br />          
 
 ### 🛠 &nbsp;Tech Stack
 

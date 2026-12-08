@@ -81,5 +81,5 @@ href="https://athena-designs.com/" target="_blank">WANT TO KNOW MORE?</a>
 <!--  Connect me on <a href="https://www.linkedin.com/in/hidaytrahman/">![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)</a> -->
  
 
-- Also available on [Twitter](https://twitter.com/athena-designs) 
+- Also available on [X]([https://x.com/athena-designs](https://x.com/designs_athena)) 
 

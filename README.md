@@ -34,7 +34,7 @@ href="https://athena-designs.com/" target="_blank">WANT TO KNOW MORE?</a>
 ![Svelte](https://img.shields.io/badge/-Svelte-05122A?style=flat&logo=svelte)
 ![SvelteKit](https://img.shields.io/badge/-SvelteKit-05122A?style=flat&logo=svelte)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![TypeScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=typescript)&nbsp;
+![TypeScript](https://img.shields.io/badge/-TypeScript-05122A?style=flat&logo=typescript)&nbsp;
 ![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp;
 ![Angular](https://img.shields.io/badge/-Angular-05122A?style=flat&logo=angular&logoColor=FFA518)&nbsp;
 ![SASS](https://img.shields.io/badge/-SASS-05122A?style=flat&logo=sass)&nbsp;
